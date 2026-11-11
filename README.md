@@ -1,3 +1,8 @@
+# Important Note
+
+As of November 11 2026, Odil is no longer supported or updated. Current opened issues will stay unresolved, and current pull requests will stay unmerged. Many thanks to all contributors!
+
+
 # Odil
 
 [![Build Status (Travis)](https://travis-ci.com/lamyj/odil.svg?branch=master)](https://travis-ci.com/lamyj/odil)
